@@ -1,0 +1,100 @@
+{
+  "timestamp": "2026-11-22T03:43:06",
+  "system": "SpCas9",
+  "n_guides": 4,
+  "repeats": 5,
+  "sizes_bp": [
+    100000,
+    500000,
+    1000000
+  ],
+  "gpu_used": false,
+  "gpu": {
+    "available": false,
+    "simulated": false,
+    "device_name": "None",
+    "compute_capability": "",
+    "total_memory_mb": 0.0,
+    "free_memory_mb": 0.0,
+    "reason": "No CUDA-capable NVIDIA GPU / driver detected. Running in CPU-only mode.",
+    "extra": {}
+  },
+  "hardware": {
+    "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpu_logical_cores": 1,
+    "ram_gb": 3.9
+  },
+  "method": "Synthetic random reference (seed 20261110), 4 random 20-nt guides per run, both strands scanned, PAM check on. Timings are wall-clock per run after 1 warm-up run(s); GPU timing includes guide upload + kernels + result download but excludes the one-time reference upload (reported separately as upload_s).",
+  "notes": [
+    "No real CUDA GPU detected: CPU-only benchmark. GPU speed-up is not available - no GPU numbers were estimated or simulated."
+  ],
+  "rows": [
+    {
+      "mean_s": 0.010771195999973315,
+      "min_s": 0.0105470900000455,
+      "max_s": 0.011139704000015627,
+      "std_s": 0.000233632585757806,
+      "total_s": 0.05385597999986658,
+      "repeats": 5,
+      "warmup_runs": 1,
+      "windows_per_s": 74255820.80225645,
+      "kernel_mean_s": null,
+      "peak_host_mem_mb": 0.48,
+      "process_cpu_percent": 111.1,
+      "gpu_util_percent": null,
+      "gpu_mem_mb": null,
+      "upload_s": null,
+      "size_bp": 100000,
+      "engine": "cpu",
+      "n_guides": 4,
+      "throughput_mbp_s": 74.27216067760553,
+      "validated": true,
+      "speedup": null
+    },
+    {
+      "mean_s": 0.0524841315999538,
+      "min_s": 0.05188662199998362,
+      "max_s": 0.0535922329999039,
+      "std_s": 0.0006015853502001631,
+      "total_s": 0.262420657999769,
+      "repeats": 5,
+      "warmup_runs": 1,
+      "windows_per_s": 76210158.72926287,
+      "kernel_mean_s": null,
+      "peak_host_mem_mb": 2.38,
+      "process_cpu_percent": 99.0,
+      "gpu_util_percent": null,
+      "gpu_mem_mb": null,
+      "upload_s": null,
+      "size_bp": 500000,
+      "engine": "cpu",
+      "n_guides": 4,
+      "throughput_mbp_s": 76.21351212379632,
+      "validated": true,
+      "speedup": null
+    },
+    {
+      "mean_s": 0.10951491880000504,
+      "min_s": 0.1086158330000444,
+      "max_s": 0.1104283579999219,
+      "std_s": 0.0006905175134840239,
+      "total_s": 0.5475745940000252,
+      "repeats": 5,
+      "warmup_runs": 1,
+      "windows_per_s": 73047801.0453461,
+      "kernel_mean_s": null,
+      "peak_host_mem_mb": 4.77,
+      "process_cpu_percent": 100.4,
+      "gpu_util_percent": null,
+      "gpu_mem_mb": null,
+      "upload_s": null,
+      "size_bp": 1000000,
+      "engine": "cpu",
+      "n_guides": 4,
+      "throughput_mbp_s": 73.049408132325,
+      "validated": true,
+      "speedup": null
+    }
+  ]
+}

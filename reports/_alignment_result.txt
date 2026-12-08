@@ -1,0 +1,29 @@
+#1 guide_1 synthetic_chrA (+) 3001-3020 PAM TGG mismatches [] identity 100.0%
+Guide  TGGTGTTAACCTTACTATAC
+       ||||||||||||||||||||
+Target TGGTGTTAACCTTACTATAC
+
+#2 guide_1 synthetic_chrA (-) 9004-9023 PAM AGG mismatches [3, 8] identity 90.0%
+Guide  TGGTGTTAACCTTACTATAC
+       ||x||||x||||||||||||
+Target TGTTGTTCACCTTACTATAC
+
+#3 guide_1 synthetic_chrB (+) 5001-5020 PAM GGG mismatches [4, 9, 14] identity 85.0%
+Guide  TGGTGTTAACCTTACTATAC
+       |||x||||x||||x||||||
+Target TGGAGTTACCCTTCCTATAC
+
+#4 guide_1 synthetic_chrA (+) 15001-15020 PAM CGG mismatches [2, 5, 11, 18] identity 80.0%
+Guide  TGGTGTTAACCTTACTATAC
+       |x||x|||||x||||||x||
+Target TTGTTTTAACGTTACTAAAC
+
+#1 guide_2 synthetic_chrB (-) 2004-2023 PAM CGG mismatches [] identity 100.0%
+Guide  TCCCGCTCCGGGGTTTGGCT
+       ||||||||||||||||||||
+Target TCCCGCTCCGGGGTTTGGCT
+
+#2 guide_2 synthetic_chrA (+) 12001-12020 PAM AGG mismatches [1, 6] identity 90.0%
+Guide  TCCCGCTCCGGGGTTTGGCT
+       x||||x||||||||||||||
+Target ACCCGGTCCGGGGTTTGGCT

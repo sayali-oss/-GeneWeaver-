@@ -1,0 +1,22 @@
+{
+  "aggregate": {
+    "n": 1,
+    "refs": 2,
+    "guides": 3,
+    "targets": 2,
+    "offs": 4,
+    "avg_score": 30.83
+  },
+  "gpu": {
+    "available": false,
+    "simulated": false,
+    "device_name": "None",
+    "compute_capability": "",
+    "total_memory_mb": 0.0,
+    "free_memory_mb": 0.0,
+    "reason": "No CUDA-capable NVIDIA GPU / driver detected. Running in CPU-only mode.",
+    "extra": {}
+  },
+  "latest": "Verification run",
+  "total_s": 0.0162
+}
